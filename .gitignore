@@ -1,15 +1,23 @@
-# course config files
+# Course configuration files
 *.yaml
 
-# gradle
+# Gradle
 .gradle/
-build
+**/build/
 
+# IDE files
+.idea/
+*.iml
+out/
 
-# idea config
-.idea
+# Compiled files
+*.class
 
-# old stages
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Old stages
 /Battleship with Java/*
 !/Battleship with Java/task/
 /Battleship with Java/task/*
